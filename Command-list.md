@@ -1,4 +1,4 @@
-> bundle {add _item_/list/clear} 
+> bundle {add _quantity_ _item_ | list | clear} 
 
 Handles bundling of items to see prices for, say, a profession leveling kit
 
