@@ -1,28 +1,28 @@
-> bundle {add <item>/list/clear} 
+> bundle {add _item_/list/clear} 
 
 Handles bundling of items to see prices for, say, a profession leveling kit
 
 ***
 
-> chrealm <realm>
+> chrealm _realm_
 
 Changes the current context's realm
 
 ***
 
-> flip <item>
+> flip _item_
 
 Sees the potential for flipping given item (buying all up to 80% dbmarket and selling them at 100% dbmarket)
 
 ***
 
-> reset <item> <max%> <sell%>
+> reset _item_ _max%_ _sell%_
 
 Sees the potential for trying to reset the market on a given item (buying up all to max% and selling at sell%). Basically a configurable flip
 
 ***
 
-> see <item>
+> see _item_
 
 Shows all the auctions for given item
 
@@ -34,25 +34,25 @@ Shows the top 10 sellers in auction house total posted value
 
 ***
 
-> spy <seller>
+> spy _seller_
 
 Shows all the auctions posted by given seller as well as information on those auctions
 
 ***
 
-> tsm <item>
+> tsm _item_
 
 Shows info from TradeSkillMaster on given item (market value, region average sell price, sale rate ...)
 
 ***
 
-> tuj <item>
+> tuj _item_
 
 Opens The Undermine Journal's page for given item
 
 ***
 
-> what is <item>
+> what is _item_
 
 Opens wowhead's page for given item
 
